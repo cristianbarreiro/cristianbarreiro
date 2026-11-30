@@ -64,14 +64,11 @@
 </h1>
 
 <div align="center">
-
 <p align="center">
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=cristianbarreiro&theme=transparent&hide_border=true&timezone=-03%3A00&date_format=j%2Fn%5B%2FY%5D&stroke=FFFFFF&sideNums=FFFFFF&fire=FFFFFF&sideLabels=0012FF&currStreakLabel=0012FF&currStreakNum=FFFFFF&ring=FFFFFF" alt="GitHub Streak" /></a>
-</a>
   <img height="165"
     src="https://github.com/cristianbarreiro/cristianbarreiro/blob/main/profile/top-langs.svg?raw=1" />
 </p>
-
 </div>
 <div align="center">
 
